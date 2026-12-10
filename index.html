@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="CreatorEarn - plan content and track creator income.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css"><title>CreatorEarn</title>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">✦</span><div><b>CreatorEarn</b><small>Make content. Grow. Earn.</small></div></div><button id="exportBtn" class="outline">Export data</button></header>
+<main>
+<section class="hero"><div><p class="eyebrow">YOUR CREATOR WORKSPACE</p><h1>Turn your creativity<br><em>into opportunity.</em></h1><p class="muted">Plan posts, track collaborations and record your creator income in one place.</p></div><div class="hero-art">✦<span>CREATOR<br>MODE</span></div></section>
+<section class="stats">
+<div class="stat"><span>Income recorded</span><strong id="incomeTotal">₹0</strong><small>From your entries</small></div>
+<div class="stat"><span>Content published</span><strong id="postTotal">0</strong><small>Posts you logged</small></div>
+<div class="stat"><span>Pending payments</span><strong id="pendingTotal">₹0</strong><small>Awaiting payment</small></div>
+</section>
+<nav class="tabs"><button class="tab active" data-tab="dashboard">Dashboard</button><button class="tab" data-tab="content">Content planner</button><button class="tab" data-tab="income">Income tracker</button><button class="tab" data-tab="ideas">Ideas</button></nav>
+<section id="dashboard" class="panel active">
+<div class="section-head"><div><p class="eyebrow">OVERVIEW</p><h2>Your creator journey</h2></div></div>
+<div class="grid2"><article class="card"><h3>Quick actions</h3><button class="primary full" data-goto="content">＋ Add a content post</button><button class="secondary full" data-goto="income">＋ Record income</button><p class="hint">Start by logging your posts and any real payments you receive.</p></article>
+<article class="card"><h3>Ways creators can earn</h3><ul class="clean"><li>Brand sponsorships and paid collaborations</li><li>Affiliate links for eligible purchases</li><li>Platform monetization, if eligible</li><li>Sell digital products or services</li></ul></article></div>
+<div class="card notice"><b>Important</b><p>CreatorEarn is a free tracking and planning tool. It does not pay users for views or guarantee income. You must join legitimate creator or affiliate programs and follow their rules.</p></div>
+</section>
+<section id="content" class="panel">
+<div class="section-head"><div><p class="eyebrow">PUBLISH WITH PURPOSE</p><h2>Content planner</h2></div></div>
+<form id="postForm" class="card formgrid"><label>Post title<input id="postTitle" required placeholder="e.g. Tiny village rescue video"></label><label>Platform<select id="postPlatform"><option>Instagram</option><option>YouTube</option><option>Facebook</option><option>Other</option></select></label><label>Status<select id="postStatus"><option>Idea</option><option>Planned</option><option>Published</option></select></label><label>Post date<input id="postDate" type="date"></label><button class="primary">Add post</button></form>
+<div id="postsList" class="stack"></div>
+</section>
+<section id="income" class="panel">
+<div class="section-head"><div><p class="eyebrow">KEEP TRACK</p><h2>Income tracker</h2></div></div>
+<form id="incomeForm" class="card formgrid"><label>Income source<input id="incomeSource" required placeholder="e.g. Brand collaboration"></label><label>Amount (₹)<input id="incomeAmount" required type="number" min="1" step="0.01" placeholder="500"></label><label>Payment status<select id="incomeStatus"><option>Received</option><option>Pending</option></select></label><label>Date<input id="incomeDate" type="date"></label><button class="primary">Save income</button></form>
+<div id="incomeList" class="stack"></div>
+</section>
+<section id="ideas" class="panel">
+<div class="section-head"><div><p class="eyebrow">BEAT THE BLANK PAGE</p><h2>Content idea starters</h2></div></div>
+<div class="idea-grid">
+<div class="idea"><b>Miniature story</b><p>A tiny village faces a sudden flood. A giant helping hand arrives with an unexpected solution.</p><button class="copy" data-copy="A tiny village faces a sudden flood. A giant helping hand arrives with an unexpected solution.">Copy idea</button></div>
+<div class="idea"><b>Before / after</b><p>Show a messy corner transformed into a beautiful miniature village scene.</p><button class="copy" data-copy="Show a messy corner transformed into a beautiful miniature village scene.">Copy idea</button></div>
+<div class="idea"><b>Audience challenge</b><p>Ask viewers to choose the next animal, food or rescue story in the comments.</p><button class="copy" data-copy="Ask viewers to choose the next animal, food or rescue story in the comments.">Copy idea</button></div>
+<div class="idea"><b>Creator tip</b><p>Share one simple editing trick that makes a short video more satisfying.</p><button class="copy" data-copy="Share one simple editing trick that makes a short video more satisfying.">Copy idea</button></div>
+</div>
+</section>
+<footer>CreatorEarn · Free starter app · Your entries stay on this device.</footer>
+</main><div id="toast" role="status"></div><script src="app.js"></script>
+</body></html>
